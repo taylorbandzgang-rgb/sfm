@@ -1,0 +1,262 @@
+{
+ "program": "SFM-1C",
+ "scope": "derivation and constraint-propagation audit only; no tuning, no new interactions, no altered action, no evolution runs before the closure audit passes",
+ "action": "S = int d^4x sqrt(-g) [R/2 + L_Psi], minimal coupling, (-,+,+,+), 8 pi G = 1, m = 1, lam = 0.5",
+ "metric": "ds^2 = -dt^2 + a(th,t)^2 [A(th,t)^2 dph^2 + dth^2] + b(th,t)^2 dz^2, A dynamical, z open",
+ "partA_second_derivative_structure": {
+  "Gtt": {
+   "att": "0",
+   "Att": "0",
+   "btt": "0"
+  },
+  "Gtth": {
+   "att": "0",
+   "Att": "0",
+   "btt": "0"
+  },
+  "Gthth": {
+   "att": "-1/a_s",
+   "Att": "-1/A_s",
+   "btt": "-1/b_s"
+  },
+  "Gphph": {
+   "att": "-1/a_s",
+   "Att": "0",
+   "btt": "-1/b_s"
+  },
+  "Gzz": {
+   "att": "-2/a_s",
+   "Att": "-1/A_s",
+   "btt": "0"
+  },
+  "Gtz": "0",
+  "Gthz": "0",
+  "Gtz_is_zero": true,
+  "Gthz_is_zero": true
+ },
+ "partA_evolution_matrix": {
+  "rows": [
+   "Gthth",
+   "Gphph",
+   "Gzz"
+  ],
+  "cols": [
+   "att",
+   "Att",
+   "btt"
+  ],
+  "entries": [
+   [
+    "-1/a_s",
+    "-1/A_s",
+    "-1/b_s"
+   ],
+   [
+    "-1/a_s",
+    "0",
+    "-1/b_s"
+   ],
+   [
+    "-2/a_s",
+    "-1/A_s",
+    "0"
+   ]
+  ],
+  "det": "-2/(A_s*a_s*b_s)"
+ },
+ "partA_D_equation": {
+  "coeff_Att_in_D": "-1/A_s",
+  "coeff_att_in_D": "0",
+  "coeff_btt_in_D": "0"
+ },
+ "partB_closed_forms": {
+  "Gtt_closed_max": 8.881784197001252e-16,
+  "Gzz_closed_max": 9.15271866062722,
+  "D_rest_minus_Dfix_max": 3.480778005122958,
+  "Gtth_fit_coeffs": [
+   1.0000000000000002,
+   1.0000000000000024,
+   1.0,
+   1.0,
+   0.9999999999999987,
+   0.9999999999999998,
+   -3.885780586188048e-16
+  ],
+  "Gtth_fit_max_resid": 6.661338147750939e-15
+ },
+ "partB_fixedA_limit": {
+  "Gtt_vs_SFM1A_max": 5.329070518200751e-15,
+  "Gzz_vs_SFM1A_max": 1.7763568394002505e-15,
+  "Gtth_vs_SFM1A_max": 4.440892098500626e-16,
+  "D_vs_SFM1A_max": 8.881784197001252e-16
+ },
+ "partB2_evolution_closed_forms": {
+  "Gzz_closed_max": 3.552713678800501e-15,
+  "Gthth_closed_max": 1.1102230246251565e-15,
+  "Gphph_closed_max": 8.881784197001252e-16,
+  "D_closed_max": 3.552713678800501e-15
+ },
+ "partB2_KG": {
+  "box_div_minus_cf_max_abs_interior": 5.7505353047895585e-05,
+  "box_scale": 0.5500619623853071,
+  "method": "finite differences, edge_order=2, interior only"
+ },
+ "partB2_T_conservation": {
+  "divT_t_minus_RHS_max_interior": 8.40309982689802e-05,
+  "divT_th_minus_RHS_max_interior": 0.00034172955341754425,
+  "RHS_scale": 0.9591222380875705,
+  "method": "finite differences, edge_order=2, interior only"
+ },
+ "partB3_Bianchi": {
+  "divG_t_max_interior": 0.0005953062165072326,
+  "divG_th_max_interior": 0.00025760236518379553,
+  "G_scale": 1.3210578721578699,
+  "method": "finite differences, edge_order=2, interior only"
+ },
+ "partC_propagation_derivation": {
+  "divCt_coeff_dCHdt": "1",
+  "divCth_coeff_dCMdt": "1",
+  "dCHdt_rhs_coeffs": {
+   "CH(t, th)": "Derivative(b(t, th), t)/b(t, th) + 2*Derivative(a(t, th), t)/a(t, th) + Derivative(A(t, th), t)/A(t, th)",
+   "CM(t, th)": "-Derivative(b(t, th), th)/(a(t, th)**2*b(t, th)) - Derivative(A(t, th), th)/(A(t, th)*a(t, th)**2)",
+   "Derivative(CH(t, th), th)": "0",
+   "Derivative(CM(t, th), th)": "-1/a(t, th)**2",
+   "E1(t, th)": "-Derivative(a(t, th), t)/a(t, th)",
+   "E2(t, th)": "-Derivative(a(t, th), t)/a(t, th) - Derivative(A(t, th), t)/A(t, th)",
+   "EZ(t, th)": "-Derivative(b(t, th), t)/b(t, th)",
+   "Derivative(E1(t, th), th)": "0",
+   "Derivative(E2(t, th), th)": "0"
+  },
+  "dCMdt_rhs_coeffs": {
+   "CH(t, th)": "0",
+   "CM(t, th)": "Derivative(b(t, th), t)/b(t, th) + 2*Derivative(a(t, th), t)/a(t, th) + Derivative(A(t, th), t)/A(t, th)",
+   "Derivative(CH(t, th), th)": "0",
+   "Derivative(CM(t, th), th)": "0",
+   "E1(t, th)": "Derivative(b(t, th), th)/b(t, th) + Derivative(a(t, th), th)/a(t, th) + Derivative(A(t, th), th)/A(t, th)",
+   "E2(t, th)": "-Derivative(a(t, th), th)/a(t, th) - Derivative(A(t, th), th)/A(t, th)",
+   "EZ(t, th)": "-Derivative(b(t, th), th)/b(t, th)",
+   "Derivative(E1(t, th), th)": "1",
+   "Derivative(E2(t, th), th)": "0"
+  },
+  "remainder_H": "0",
+  "remainder_M": "0"
+ },
+ "partF_data_residuals": {
+  "C_H_max_interior": 6.479325787012158e-07,
+  "C_M_max_interior": 1.1846770166107357e-06,
+  "SFM1B_R_H": 6.4e-07,
+  "SFM1B_R_M": 9.1e-07,
+  "note": "dynamical (H),(M) at H_A=0 reduce to SFM-1A forms"
+ },
+ "partF_evolution_solve": {
+  "detM_min_abs_interior": 2.0833333333333335,
+  "v_vs_vD_max_interior": 3.747002708109903e-15,
+  "u_range": [
+   -30.380464344603183,
+   -5.580326120584836
+  ],
+  "v_range": [
+   -8.881784197001252e-16,
+   9.138510304040892e-08
+  ],
+  "w_range": [
+   16.782494747848673,
+   63.19143257585894
+  ],
+  "evolution_residual_max_interior": 1.7319479184152442e-14
+ },
+ "partD_pole_regularity": {
+  "v_at_theta": {
+   "0.002": 3.089402326761923e-16,
+   "0.005": -3.020858303087737e-17,
+   "0.01": 1.036853030733989e-15,
+   "0.02": 1.295669029965224e-14,
+   "0.05": 4.350244123263458e-13,
+   "0.1": 6.693159915194258e-12,
+   "0.5": 3.726835923201222e-09
+  },
+  "Addot_at_theta": {
+   "0.002": 7.279217922678987e-19,
+   "0.005": -1.4235343468393895e-19,
+   "0.01": 1.0586047412945187e-17,
+   "0.02": 2.54368060283336e-16,
+   "0.05": 2.184646917174018e-14,
+   "0.1": 6.651847002182656e-13,
+   "0.5": 1.7054461421358725e-09
+  },
+  "v_at_pi_minus": {
+   "0.002": 3.089402326761923e-16,
+   "0.01": 1.036853030733989e-15,
+   "0.05": 4.350244123263458e-13
+  }
+ },
+ "partE_DAE": {
+  "det_symbolic": "-2*Hb_sy",
+  "det_at_HA0": "-2*Hb (same singular surface Hb = 0 as SFM-1B, up to row scaling)",
+  "algebraic_denominator": "2*Ha + HA",
+  "denominator_at_data_min": 7.637304159925978,
+  "crossing_condition_general": "R2 = (2Ha+HA) R1 at Hb = 0, where R1 = -2 S_m - dHA - (Hb-Ha)(b'/b) - HA(a'/a + A'/A), R2 = S_H' - (Ha+Hb) HA'",
+  "crossing_condition_at_HA0": "S_H' = 2 Ha (-2 S_m + (b'/b) Ha) -- identical to SFM-1B",
+  "scope": "Hb = 0 remains an initial-data construction obstruction; during evolution the rates are evolved, not solved, so it is not an evolution obstruction"
+ },
+ "partC2_constraints_recomputed": {
+  "C_H_max_interior": 2.860186939734888e-06,
+  "C_M_max_interior": 5.144530759726429e-07
+ },
+ "partC2_propagation_check": {
+  "Cdot_H_taylor_1e-4_max": 1.1632010294215789,
+  "Cdot_H_taylor_5e-5_max": 0.5897164315626924,
+  "Cdot_M_taylor_1e-4_max": 0.078372068098298,
+  "Cdot_M_taylor_5e-5_max": 0.04761378622208934,
+  "Cdot_H_pred_max": 1.6935098405409922e-05,
+  "Cdot_M_pred_max": 5.631766433721551e-06,
+  "taylor_vs_pred_H_max_diff": 0.5897189855984819,
+  "taylor_vs_pred_M_max_diff": 0.047608637753635843,
+  "C_scale": 2.860186939734888e-06
+ },
+ "partE_DAE_numeric": {
+  "det_plus_2Hb_max_abs": 4.440892098500626e-15,
+  "det_equals_minus_2Hb": true
+ },
+ "partD_pole_generic": {
+  "v_limit_theta_0": "-9906874999999968543937/549037500000000000000000",
+  "v_limit_theta_pi": "9906875000000031043937/449212500000000000000000",
+  "K2_limit_theta_0": "309759999999999954071/257681600000000000000",
+  "K2_limit_theta_pi": "147839999999999954071/210830400000000000000",
+  "v_numeric_theta_0.001": -0.018044451724521654,
+  "v_numeric_theta_0.01": -0.018081532406739865,
+  "v_numeric_theta_0.1": -0.02175292180389166
+ },
+ "decision": {
+  "verdict": "DYNAMICALLY CLOSED -- EVOLUTION TEST AUTHORIZED",
+  "evolution_system": {
+   "equations": [
+    "(Z) G^z_z = T^z_z",
+    "(T1) G^th_th = T^th_th",
+    "(T2) G^ph_ph = T^ph_ph (A evolution)",
+    "Klein-Gordon box Psi = Psi + 0.5 |Psi|^2 Psi"
+   ],
+   "determinant": "det M = -2/(A a b) != 0 for a, A, b > 0",
+   "A_promotion": "A promoted only through (T2)/(phi phi): v = A_ddot/A determined by (D) = (T1)-(T2); no imposed evolution law"
+  },
+  "propagation_conditions": {
+   "dC_H_dt": "-(2Ha+HA+Hb) C_H + (b'/(a^2 b) + A'/(A a^2)) C_M + (1/a^2) dC_M/dth + Ha E_1 + (Ha+HA) E_2 + Hb E_Z",
+   "dC_M_dt": "-(2Ha+HA+Hb) C_M - (b'/b + a'/a + A'/A) E_1 + (a'/a + A'/A) E_2 + (b'/b) E_Z - dE_1/dth",
+   "when_evolution_holds": "linear homogeneous in (C_H, C_M, dC_M/dth); C_H = C_M = 0 initially implies they remain zero",
+   "D_status": "(D) = E_1 - E_2: identically zero when (T1) and (T2) both hold; it is the A evolution equation, not a constraint to propagate"
+  },
+  "SFM-1B_obstruction_status": {
+   "obstruction": "Cdot_D = 2.35-8.41 (O(1)) for fixed A",
+   "resolution": "resolved by promoting A: the obstruction was an artifact of the fixed-A ansatz imposing (D) as a constraint while (T1) alone evolved the theta-theta sector",
+   "scope": "no change to the action, metric conventions, or matter content; only the ansatz restriction A = A(th) is lifted"
+  },
+  "pole_regularity": "v = A_ddot/A tends to finite limits (-0.018044 at th=0, +0.022053 at th=pi) for generic regular data; A_ddot = v A -> 0 at the poles",
+  "DAE": "det = -2 Hb; Hb = 0 remains an initial-data construction obstruction, not an evolution obstruction",
+  "caveats": [
+   "Taylor-step finite-difference check is consistent with but does not resolve the ~1e-5 propagation rates (O(delta) truncation; theta-FD noise ~1e-6 in C).",
+   "At t = 0 for the SFM-1B representative data, A_ddot = 0 (A momentarily static with zero acceleration, because the data satisfy (D) with H_A = 0); A acquires nonzero A_ddot as the other fields evolve.",
+   "Bianchi numerical residual 6e-4 is FD truncation; the substantive check is the closed forms matching the symbolic Einstein tensor to ~1e-15."
+  ],
+  "authorized": "evolution may now be tested from the SFM-1B initial data (representative eps = 0.2, real, H_a0 = 5.0)"
+ }
+}

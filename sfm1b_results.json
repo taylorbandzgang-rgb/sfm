@@ -1,0 +1,2174 @@
+{
+ "program": "SFM-1B",
+ "scope": "constraint-compatibility audit only: full coupled initial-data system (H)+(M)+(D); no evolution, no added interactions, no action change, no matter-model change",
+ "action": "S = int d^4x sqrt(-g) [R/2 + L_Psi], minimal coupling, (-,+,+,+), 8 pi G = 1, m = 1, lam = 0.5",
+ "metric": "ds^2 = -dt^2 + a^2 [A^2 dph^2 + dth^2] + b^2 dz^2, A = sin th (1 - 0.2 sin^2 th), a(th,0) = 1",
+ "grid": "uniform th grid, N = 4001, dth = 7.854e-04",
+ "runs": {
+  "main_eps0.2_real_Ha0_1.0": {
+   "name": "main_eps0.2_real_Ha0_1.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 1.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.007270060002386228,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.7186393195086652,
+    "stop_index": 915.0,
+    "Hb0": -0.5750000000000001,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 916,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 3.652078741089859e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 3.1861049493916993e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 1.2889560391249333e-08,
+    "R_D_max_full": 1.3869339371419542e-08,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.11995645878471418
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.24490455943670053,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 4.894096185850216e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -4.330643254280724e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.0889520924069964,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 1.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -0.5750000000000001,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 1.2889560307982606e-08,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.001359518278605254,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 6.04153955618969e-06,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 175.61664300859982,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.7186 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_real_Ha0_0.5": {
+   "name": "eps0.2_real_Ha0_0.5",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 0.5,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.01067917880956927,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.49637163926718736,
+    "stop_index": 632.0,
+    "Hb0": -0.40000000000000013,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 633,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 2.7708365493012144e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 3.5786415483254896e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 3.34710760496737e-09,
+    "R_D_max_full": 3.618527713578068e-09,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.05866855546375555
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.17127253527174485,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 7.673300206009499e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -7.0254565568918406e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.04261835061137,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 0.5,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -0.40000000000000013,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 3.3471074800672795e-09,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.002219239877477852,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 1.928649515980929e-06,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 225.29590054498215,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.4964 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_real_Ha0_2.0": {
+   "name": "eps0.2_real_Ha0_2.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 2.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.007108382525663787,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 1.4576989912656642,
+    "stop_index": 1856.0,
+    "Hb0": -1.0375,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 1857,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 3.8651188716265494e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 6.809922759587472e-07,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 8.687135971685578e-08,
+    "R_D_max_full": 8.853281280307712e-08,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.32769435677485076
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.4047805169455786,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 2.9524028923132004e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -2.4054888450873183e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.3408917148562214,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 2.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -1.0375,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 8.687135988338923e-08,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 8.896729021046212e-05,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 8.473855539481434e-06,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 89.33990914545875,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 1.4577 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_real_Ha0_3.0": {
+   "name": "eps0.2_real_Ha0_3.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 3.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.03560917370118093,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 2.326349359983242,
+    "stop_index": 2962.0,
+    "Hb0": -1.5250000000000001,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 2963,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 5.017446191857289e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 5.444586333031021e-07,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 9.13851044281877e-08,
+    "R_D_max_full": 9.13851044281877e-08,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.33333333333333337
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.27505913587821657,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 2.4500166106278075e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -1.8393501117868124e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.659785575436773,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 3.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -1.5250000000000001,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 9.138510748130102e-08,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 9.843968573441941e-05,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 3.003730643658109e-06,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 42.32314195036897,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 2.3263 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_real_Ha0_4.0": {
+   "name": "eps0.2_real_Ha0_4.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 4.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.00020470801162698286,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 3.035563901531138,
+    "stop_index": 3865.0,
+    "Hb0": -2.01875,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 3866,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 5.970864922488772e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 7.293131673441478e-07,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 9.13851044281877e-08,
+    "R_D_max_full": 9.13851044281877e-08,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.33333333333333337
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.03672911841583175,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 2.318836399765668e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -1.6182662219286373e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.7719179597529064,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 4.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -2.01875,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 9.138510392858734e-08,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 1.1307951940153771e-05,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 5.392656287073194e-06,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 23.581584617485234,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 3.0356 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_real_Ha0_5.0": {
+   "name": "eps0.2_real_Ha0_5.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 5.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 1.3565307301102791,
+    "Hb_singular_stop": 0.0,
+    "stop_theta": null,
+    "stop_index": 4000.0,
+    "Hb0": -2.5149999999999997,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 4001,
+   "completed_interval": true,
+   "Ha_range": [
+    3.818652079962989,
+    7.932306399149833
+   ],
+   "Hb_range": [
+    -3.8406933111764845,
+    -1.3565307301102791
+   ],
+   "residuals": {
+    "R_H_max_interior": 6.4037063829403e-07,
+    "R_H_max_full": 6.479604950371254e-07,
+    "R_M_max_interior": 9.114110789965046e-07,
+    "R_M_max_full": 9.114110789965046e-07,
+    "R_D_max_interior": 9.13851044281877e-08,
+    "R_D_max_full": 9.13851044281877e-08,
+    "R_H_scale": 4.221866567627497,
+    "R_M_scale": 3.8316536946301696,
+    "R_D_scale": 0.33333333333333337
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": -1.4135798584282295e-13,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 2.3324067664065786e-09,
+    "Ha_p_at_pi": -5.6772194274194555e-09,
+    "Hb_p_at_0": -1.5334514304229435e-09,
+    "Hb_p_at_pi": 6.264844574568071e-09,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.7738651423056608,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 5.0,
+    "Ha_at_pi": 3.818652079962989,
+    "Hb_at_0": -2.5149999999999997,
+    "Hb_at_pi": -1.3565307301102791
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 9.138510392858734e-08,
+    "Hbdot_T1_minus_T2_max_full": 9.138510392858734e-08,
+    "Cdot_H_max_interior": 6.495487856028603e-06,
+    "Cdot_H_max_full": 6.921793781700103e-06,
+    "Cdot_M_max_interior": 8.435869211176339e-06,
+    "Cdot_M_max_full": 8.435869211176339e-06,
+    "Cdot_D_max_interior": 4.079205381902951,
+    "Cdot_D_max_full": 4.079205381902951,
+    "Cdot_H_scale": 1480.0405309305756,
+    "Cdot_M_scale": 73.03008971579091,
+    "Cdot_D_scale": 5.274963328240985,
+    "Hadot_range": [
+     -93.29333833880315,
+     -20.162222277894745
+    ],
+    "Hbdot_range": [
+     14.941928410052384,
+     48.46459757684253
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": true,
+   "propagation_ok": false,
+   "propagation_HM_ok": true,
+   "propagation_D_ok": false,
+   "status": "VALID INITIAL DATA: regular nonconstant-b solution of (H)+(M)+(D) with small residuals -- NOT yet a cosmological solution. Propagation reported separately: (H),(M) propagate=True, (D) propagates=False"
+  },
+  "eps0.2_real_Ha0_6.0": {
+   "name": "eps0.2_real_Ha0_6.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 6.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 2.0821876156988726,
+    "Hb_singular_stop": 0.0,
+    "stop_theta": null,
+    "stop_index": 4000.0,
+    "Hb0": -3.0124999999999997,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 4001,
+   "completed_interval": true,
+   "Ha_range": [
+    5.007486093912069,
+    9.720001797273602
+   ],
+   "Hb_range": [
+    -4.753661113913644,
+    -2.0821876156988726
+   ],
+   "residuals": {
+    "R_H_max_interior": 6.403709829072568e-07,
+    "R_H_max_full": 6.479608067877507e-07,
+    "R_M_max_interior": 1.092181407716386e-06,
+    "R_M_max_full": 1.092181407716386e-06,
+    "R_D_max_interior": 9.13851044281877e-08,
+    "R_D_max_full": 9.13851044281877e-08,
+    "R_H_scale": 4.221866567627497,
+    "R_M_scale": 4.510641436926887,
+    "R_D_scale": 0.33333333333333337
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": -1.4135798584282295e-13,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 2.4194832856857576e-09,
+    "Ha_p_at_pi": -3.4106854824156326e-09,
+    "Hb_p_at_0": -1.515357608235062e-09,
+    "Hb_p_at_pi": 3.5721163022481362e-09,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.7738651423056608,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 6.0,
+    "Ha_at_pi": 5.007486093912069,
+    "Hb_at_0": -3.0124999999999997,
+    "Hb_at_pi": -2.0821876156988726
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 9.138510392858734e-08,
+    "Hbdot_T1_minus_T2_max_full": 9.138510392858734e-08,
+    "Cdot_H_max_interior": 8.555307864810402e-06,
+    "Cdot_H_max_full": 9.135719405861664e-06,
+    "Cdot_M_max_interior": 1.2135924213785287e-05,
+    "Cdot_M_max_full": 1.2135924213785287e-05,
+    "Cdot_D_max_interior": 4.939084173012764,
+    "Cdot_D_max_full": 4.939084173012764,
+    "Cdot_H_scale": 2733.174041971101,
+    "Cdot_M_scale": 106.7118977619305,
+    "Cdot_D_scale": 6.457351609573306,
+    "Hadot_range": [
+     -140.59623216278771,
+     -35.90144218727039
+    ],
+    "Hbdot_range": [
+     22.939412037733412,
+     72.15587052196383
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": true,
+   "propagation_ok": false,
+   "propagation_HM_ok": true,
+   "propagation_D_ok": false,
+   "status": "VALID INITIAL DATA: regular nonconstant-b solution of (H)+(M)+(D) with small residuals -- NOT yet a cosmological solution. Propagation reported separately: (H),(M) propagate=True, (D) propagates=False"
+  },
+  "eps0.2_real_Ha0_8.0": {
+   "name": "eps0.2_real_Ha0_8.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 8.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 3.2997105800259523,
+    "Hb_singular_stop": 0.0,
+    "stop_theta": null,
+    "stop_index": 4000.0,
+    "Hb0": -4.009375,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 4001,
+   "completed_interval": true,
+   "Ha_range": [
+    7.18686324381497,
+    13.250446896971843
+   ],
+   "Hb_range": [
+    -6.544399429442286,
+    -3.2997105800259523
+   ],
+   "residuals": {
+    "R_H_max_interior": 6.403707804025771e-07,
+    "R_H_max_full": 6.479606513565273e-07,
+    "R_M_max_interior": 1.4517760608817598e-06,
+    "R_M_max_full": 1.4517760608817598e-06,
+    "R_D_max_interior": 9.13851044281877e-08,
+    "R_D_max_full": 9.13851044281877e-08,
+    "R_H_scale": 4.221866567627497,
+    "R_M_scale": 5.933919211043111,
+    "R_D_scale": 0.33333333333333337
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": -1.4135798584282295e-13,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 2.7038955532015177e-09,
+    "Ha_p_at_pi": -2.755349860048305e-09,
+    "Hb_p_at_0": -1.5820785775528745e-09,
+    "Hb_p_at_pi": 2.453409202288035e-09,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.7738651423056608,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 8.0,
+    "Ha_at_pi": 7.18686324381497,
+    "Hb_at_0": -4.009375,
+    "Hb_at_pi": -3.2997105800259523
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 9.138511813944206e-08,
+    "Hbdot_T1_minus_T2_max_full": 9.138511813944206e-08,
+    "Cdot_H_max_interior": 1.2367946784053174e-05,
+    "Cdot_H_max_full": 1.3240011579540578e-05,
+    "Cdot_M_max_interior": 2.1511446097299824e-05,
+    "Cdot_M_max_full": 2.1511446097299824e-05,
+    "Cdot_D_max_interior": 6.6744250115156945,
+    "Cdot_D_max_full": 6.6744250115156945,
+    "Cdot_H_scale": 6948.735528026013,
+    "Cdot_M_scale": 193.38391182454396,
+    "Cdot_D_scale": 8.808999305338148,
+    "Hadot_range": [
+     -262.20803635038516,
+     -75.76557164413418
+    ],
+    "Hbdot_range": [
+     42.96291369734374,
+     133.0040876746396
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": true,
+   "propagation_ok": false,
+   "propagation_HM_ok": true,
+   "propagation_D_ok": false,
+   "status": "VALID INITIAL DATA: regular nonconstant-b solution of (H)+(M)+(D) with small residuals -- NOT yet a cosmological solution. Propagation reported separately: (H),(M) propagate=True, (D) propagates=False"
+  },
+  "eps0.2_real_Ha0_10.0": {
+   "name": "eps0.2_real_Ha0_10.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 10.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 4.411896863488101,
+    "Hb_singular_stop": 0.0,
+    "stop_theta": null,
+    "stop_index": 4000.0,
+    "Hb0": -5.0075,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 4001,
+   "completed_interval": true,
+   "Ha_range": [
+    9.278795244769732,
+    16.75095431305726
+   ],
+   "Hb_range": [
+    -8.310476209248641,
+    -4.411896863488101
+   ],
+   "residuals": {
+    "R_H_max_interior": 6.403721162229203e-07,
+    "R_H_max_full": 6.479618877008875e-07,
+    "R_M_max_interior": 1.810089193601816e-06,
+    "R_M_max_full": 1.810089193601816e-06,
+    "R_D_max_interior": 9.13851044281877e-08,
+    "R_D_max_full": 9.13851044281877e-08,
+    "R_H_scale": 4.221866567627497,
+    "R_M_scale": 7.384873483723702,
+    "R_D_scale": 0.33333333333333337
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": -1.4135798584282295e-13,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 3.061248541412174e-09,
+    "Ha_p_at_pi": -2.8429918112708554e-09,
+    "Hb_p_at_0": -1.712693356471643e-09,
+    "Hb_p_at_pi": 2.2040537152612958e-09,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.7738651423056608,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 10.0,
+    "Ha_at_pi": 9.278795244769732,
+    "Hb_at_0": -5.0075,
+    "Hb_at_pi": -4.411896863488101
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 9.138511813944206e-08,
+    "Hbdot_T1_minus_T2_max_full": 9.138511813944206e-08,
+    "Cdot_H_max_interior": 1.6051243051151687e-05,
+    "Cdot_H_max_full": 1.7207838276078746e-05,
+    "Cdot_M_max_interior": 3.352427899327992e-05,
+    "Cdot_M_max_full": 3.352427899327992e-05,
+    "Cdot_D_max_interior": 8.411270990583729,
+    "Cdot_D_max_full": 8.411270990583729,
+    "Cdot_H_scale": 14061.499540613171,
+    "Cdot_M_scale": 305.588132723964,
+    "Cdot_D_scale": 11.144885654829567,
+    "Hadot_range": [
+     -419.72254683867675,
+     -127.43312850772831
+    ],
+    "Hbdot_range": [
+     68.83120758428616,
+     211.78312449356267
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": true,
+   "propagation_ok": false,
+   "propagation_HM_ok": true,
+   "propagation_D_ok": false,
+   "status": "VALID INITIAL DATA: regular nonconstant-b solution of (H)+(M)+(D) with small residuals -- NOT yet a cosmological solution. Propagation reported separately: (H),(M) propagate=True, (D) propagates=False"
+  },
+  "eps0.2_real_Ha0_-0.5": {
+   "name": "eps0.2_real_Ha0_-0.5",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": -0.5,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.0006084877457404915,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.4995132319207771,
+    "stop_index": 636.0,
+    "Hb0": 0.40000000000000013,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 637,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 2.793024803798838e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 4.469506329853046e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 3.4290362077582515e-09,
+    "R_D_max_full": 3.705035590828576e-09,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.0594019263109125
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.17233968448507675,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": -7.2956976863268575e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": 6.9499360529553125e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.0431580955245476,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": -0.5,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": 0.40000000000000013,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 3.429036388169493e-09,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.0030276642675236554,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 1.685440633947266e-06,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 270.2196799348397,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.4995 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_real_Ha0_-1.0": {
+   "name": "eps0.2_real_Ha0_-1.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": -1.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.003957843796618801,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.7406304680837937,
+    "stop_index": 943.0,
+    "Hb0": 0.5750000000000001,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 944,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 3.6531315594778846e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 3.14400032058737e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 1.4349305632599396e-08,
+    "R_D_max_full": 1.539599447930584e-08,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.1269056292986422
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.2518984517902355,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": -4.3685271944866005e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": 4.107438994634907e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.094414853027527,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": -1.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": 0.5750000000000001,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 1.4349305521577094e-08,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.0012682281090217185,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 1.1102847724542286e-06,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 165.60604135711753,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.7406 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_real_Ha0_-2.0": {
+   "name": "eps0.2_real_Ha0_-2.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": -2.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.0024798808749514796,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 2.05303079912093,
+    "stop_index": 2614.0,
+    "Hb0": 1.0375,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 2615,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 5.017445579014179e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 3.5198887782250665e-07,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 9.13851044281877e-08,
+    "R_D_max_full": 9.13851044281877e-08,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.33333333333333337
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.3490534014058216,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": -2.369725274669084e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": 2.1250346011751576e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.5740344090549345,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": -2.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": 1.0375,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 9.138510481676576e-08,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 8.066244061710748e-05,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 2.506218464315424e-06,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 41.480828648929645,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 2.0530 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_real_Ha0_1.0_r1_0": {
+   "name": "eps0.2_real_Ha0_1.0_r1_0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 0.0,
+   "w0": 0.0,
+   "Ha0": 1.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.017907219970604432,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.7437720607373836,
+    "stop_index": 947.0,
+    "Hb0": -0.5750000000000001,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 948,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 3.3479056260610207e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 3.266556604764048e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 1.4565930447907327e-08,
+    "R_D_max_full": 1.5622133447967812e-08,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.127908530203919
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.2528918359557571,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 4.233388960020862e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -3.821259752296112e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.0952077760470729,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 1.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -0.5750000000000001,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 1.456593068382972e-08,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.0013896576521934545,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 2.59472891794843e-06,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 175.61264225060262,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.7438 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_real_Ha0_1.0_r1_1.0": {
+   "name": "eps0.2_real_Ha0_1.0_r1_1.0",
+   "eps": 0.2,
+   "phi1": 0.0,
+   "r1": 1.0,
+   "w0": 0.0,
+   "Ha0": 1.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.7738651423056608,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.006184535637763132,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.6173229564303944,
+    "stop_index": 786.0,
+    "Hb0": -0.5750000000000001,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 787,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 6.529937672250519e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 4.550293230154434e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 7.503435359157429e-09,
+    "R_D_max_full": 8.083791872004475e-09,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.08980252304863635
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": 1.4135798584282295e-13,
+    "rho_p_at_pi": 0.21189919676055205,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 9.532617133296609e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -8.616758743020958e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.0658013377762794,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 1.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -0.5750000000000001,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 7.503435428546368e-09,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.0024878237641221546,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 1.598272410019419e-05,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 268.11782258123196,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.6173 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.1_real": {
+   "name": "eps0.1_real",
+   "eps": 0.1,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 1.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.09090909090909091,
+   "rho_min": 1.0,
+   "rho_max": 1.5641454788790692,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.01292974482894772,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.7359180791034091,
+    "stop_index": 937.0,
+    "Hb0": -0.7750000000000001,
+    "S_H0": -0.5500000000000002
+   },
+   "n_valid": 938,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 8.858206243522737e-08,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 5.353775850501508e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 5.82423423378664e-09,
+    "R_D_max_full": 6.388121573386307e-09,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.06540654077654043
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -2.4492935982947065e-17,
+    "rho_p_at_0": -9.046911093940669e-12,
+    "rho_p_at_pi": 0.18084047323079802,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 2.4081039678254105e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -1.9443084162751084e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.066683850175243,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 1.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -0.7750000000000001,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 5.824234206031065e-09,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.004595787047438238,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 1.0005893336884064e-05,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 554.5924561608094,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.7359 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.3_real": {
+   "name": "eps0.3_real",
+   "eps": 0.3,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 1.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.23076923076923075,
+   "rho_min": 1.0,
+   "rho_max": 1.9213081050259957,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.003747878551134922,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.8867145264757191,
+    "stop_index": 1129.0,
+    "Hb0": -0.3750000000000001,
+    "S_H0": 0.24999999999999978
+   },
+   "n_valid": 1130,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 7.25600538986626e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 4.0461011898834665e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 3.965759090562848e-08,
+    "R_D_max_full": 4.1944172496366505e-08,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.24991371568932574
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -7.347880794884119e-17,
+    "rho_p_at_0": 1.569073642855335e-11,
+    "rho_p_at_pi": 0.3534924323604987,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 1.3896620872236239e-08,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -1.4171420796714687e-08,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.1623072647070944,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 1.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -0.3750000000000001,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 3.965759098889521e-08,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.0014657341118939904,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 1.2228196336838693e-05,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 160.2193642635394,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.8867 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.5_real": {
+   "name": "eps0.5_real",
+   "eps": 0.5,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 1.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.3333333333333333,
+   "rho_min": 1.0,
+   "rho_max": 2.1298779353598194,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.0028627985417594443,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.9134180640312324,
+    "stop_index": 1163.0,
+    "Hb0": 0.02499999999999991,
+    "S_H0": 1.0499999999999998
+   },
+   "n_valid": 1164,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 1.5693020505302968e-06,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 5.615785418550123e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 6.851587969203266e-08,
+    "R_D_max_full": 7.148447150884252e-08,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.39566361445690773
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -1.2246467991473532e-16,
+    "rho_p_at_0": 5.965307002567129e-11,
+    "rho_p_at_pi": 0.4447829567937244,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": -0.0002003361241419445,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": 0.00020042144401215977,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.215506606008536,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 1.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": 0.02499999999999991,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 6.85158796365215e-08,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.0016982654051995727,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 2.127016434827489e-05,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 135.2882780825295,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": false,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.9134 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=False residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_phase": {
+   "name": "eps0.2_phase",
+   "eps": 0.2,
+   "phi1": 0.1,
+   "r1": 0.3,
+   "w0": 0.5,
+   "Ha0": 1.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.6921610408474332,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.014145463942955263,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.706072948894306,
+    "stop_index": 899.0,
+    "Hb0": -0.5750000000000001,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 900,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 5.16602426559043e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 3.933972947622877e-06,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 5.485617515788022e-09,
+    "R_D_max_full": 5.485617515788022e-09,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 0.1160442128108146
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": -5.3716034620272725e-11,
+    "rho_p_at_pi": 0.21627876517937095,
+    "phi_p_at_0": 9.689457477588141e-11,
+    "phi_p_at_pi": 0.09874422074858216,
+    "Ha_p_at_0": 6.1961445934484585e-09,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -5.563426248815983e-09,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.0739400373892147,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 1.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -0.5750000000000001,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 5.485617293743417e-09,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 0.0026289925765503597,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 0.001466430054689244,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 217.20959702035387,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.7061 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "eps0.2_phase_Ha0_5.0": {
+   "name": "eps0.2_phase_Ha0_5.0",
+   "eps": 0.2,
+   "phi1": 0.1,
+   "r1": 0.3,
+   "w0": 0.5,
+   "Ha0": 5.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.6921610408474332,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 1.6445561786912202,
+    "Hb_singular_stop": 0.0,
+    "stop_theta": null,
+    "stop_index": 4000.0,
+    "Hb0": -2.5149999999999997,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 4001,
+   "completed_interval": true,
+   "Ha_range": [
+    4.1380981468040305,
+    7.738737796361355
+   ],
+   "Hb_range": [
+    -3.7260912190025137,
+    -1.6445561786912202
+   ],
+   "residuals": {
+    "R_H_max_interior": 8.214654410032551e-07,
+    "R_H_max_full": 8.214654410032551e-07,
+    "R_M_max_interior": 9.158717605428635e-07,
+    "R_M_max_full": 9.158717605428635e-07,
+    "R_D_max_interior": 1.2405173432927796e-07,
+    "R_D_max_full": 1.2405173432927796e-07,
+    "R_H_scale": 3.513186746533412,
+    "R_M_scale": 3.3291441229479073,
+    "R_D_scale": 0.33333333333333337
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": -5.3716034620272725e-11,
+    "rho_p_at_pi": -7.747831204045126e-10,
+    "phi_p_at_0": 9.689457477588141e-11,
+    "phi_p_at_pi": -9.68945992775045e-11,
+    "Ha_p_at_0": 2.859389337628623e-09,
+    "Ha_p_at_pi": -1.9710957545923234e-09,
+    "Hb_p_at_0": -1.9527192164327564e-09,
+    "Hb_p_at_pi": 1.5475872290072258e-09,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.6921610408474332,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 5.0,
+    "Ha_at_pi": 4.1380981468040305,
+    "Hb_at_0": -2.5149999999999997,
+    "Hb_at_pi": -1.6445561786912202
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 1.2405173777096934e-07,
+    "Hbdot_T1_minus_T2_max_full": 1.2405173777096934e-07,
+    "Cdot_H_max_interior": 0.042445159420704925,
+    "Cdot_H_max_full": 0.042445159420704925,
+    "Cdot_M_max_interior": 0.026638092972275484,
+    "Cdot_M_max_full": 0.026638092972275484,
+    "Cdot_D_max_interior": 3.666563084467344,
+    "Cdot_D_max_full": 3.666563084467344,
+    "Cdot_H_scale": 1378.01190279364,
+    "Cdot_M_scale": 62.05210660261609,
+    "Cdot_D_scale": 4.676060194007856,
+    "Hadot_range": [
+     -89.0344337777291,
+     -24.32919103560772
+    ],
+    "Hbdot_range": [
+     16.619291360043967,
+     45.90286809901347
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": true,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "VALID INITIAL DATA: regular nonconstant-b solution of (H)+(M)+(D) with small residuals -- NOT yet a cosmological solution. Propagation reported separately: (H),(M) propagate=False, (D) propagates=False"
+  },
+  "eps0.2_phase_Ha0_6.0": {
+   "name": "eps0.2_phase_Ha0_6.0",
+   "eps": 0.2,
+   "phi1": 0.1,
+   "r1": 0.3,
+   "w0": 0.5,
+   "Ha0": 6.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": 0.16666666666666669,
+   "rho_min": 1.0,
+   "rho_max": 1.6921610408474332,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 2.2950973378800246,
+    "Hb_singular_stop": 0.0,
+    "stop_theta": null,
+    "stop_index": 4000.0,
+    "Hb0": -3.0124999999999997,
+    "S_H0": -0.15000000000000013
+   },
+   "n_valid": 4001,
+   "completed_interval": true,
+   "Ha_range": [
+    5.258314898609012,
+    9.534035313585688
+   ],
+   "Hb_range": [
+    -4.644152556857315,
+    -2.2950973378800246
+   ],
+   "residuals": {
+    "R_H_max_interior": 8.214651283644514e-07,
+    "R_H_max_full": 8.214651283644514e-07,
+    "R_M_max_interior": 1.0934971653719927e-06,
+    "R_M_max_full": 1.0934971653719927e-06,
+    "R_D_max_interior": 1.2405173432927796e-07,
+    "R_D_max_full": 1.2405173432927796e-07,
+    "R_H_scale": 3.513186746533412,
+    "R_M_scale": 4.068845391047741,
+    "R_D_scale": 0.33333333333333337
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -4.898587196589413e-17,
+    "rho_p_at_0": -5.3716034620272725e-11,
+    "rho_p_at_pi": -7.747831204045126e-10,
+    "phi_p_at_0": 9.689457477588141e-11,
+    "phi_p_at_pi": -9.68945992775045e-11,
+    "Ha_p_at_0": 2.8995350056079844e-09,
+    "Ha_p_at_pi": -1.997105623987403e-09,
+    "Hb_p_at_0": -1.8862809630866294e-09,
+    "Hb_p_at_pi": 1.3265033391490507e-09,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.6921610408474332,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 6.0,
+    "Ha_at_pi": 5.258314898609012,
+    "Hb_at_0": -3.0124999999999997,
+    "Hb_at_pi": -2.2950973378800246
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 1.2405172356011462e-07,
+    "Hbdot_T1_minus_T2_max_full": 1.2405172356011462e-07,
+    "Cdot_H_max_interior": 0.04244559998890196,
+    "Cdot_H_max_full": 0.04244559998890196,
+    "Cdot_M_max_interior": 0.026635933198133843,
+    "Cdot_M_max_full": 0.026635933198133843,
+    "Cdot_D_max_interior": 4.473106913449239,
+    "Cdot_D_max_full": 4.473106913449239,
+    "Cdot_H_scale": 2583.9746678964084,
+    "Cdot_M_scale": 94.2179927011727,
+    "Cdot_D_scale": 5.858940207971379,
+    "Hadot_range": [
+     -135.51381951527324,
+     -40.118219986133546
+    ],
+    "Hbdot_range": [
+     24.582403894921896,
+     69.18155050540142
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": true,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "VALID INITIAL DATA: regular nonconstant-b solution of (H)+(M)+(D) with small residuals -- NOT yet a cosmological solution. Propagation reported separately: (H),(M) propagate=False, (D) propagates=False"
+  },
+  "control_eps0_constant_b": {
+   "name": "control_eps0_constant_b",
+   "eps": 0.0,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 1.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": -0.0,
+   "rho_min": 1.0,
+   "rho_max": 1.0,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.03551298768004919,
+    "Hb_singular_stop": 1.0,
+    "stop_theta": 0.881216739331937,
+    "stop_index": 1122.0,
+    "Hb0": -0.9750000000000001,
+    "S_H0": -0.9500000000000002
+   },
+   "n_valid": 1123,
+   "completed_interval": false,
+   "Ha_range": [
+    NaN,
+    NaN
+   ],
+   "Hb_range": [
+    NaN,
+    NaN
+   ],
+   "residuals": {
+    "R_H_max_interior": 3.619979437388676e-07,
+    "R_H_max_full": NaN,
+    "R_M_max_interior": 7.083222897108499e-14,
+    "R_M_max_full": NaN,
+    "R_D_max_interior": 0.0,
+    "R_D_max_full": 2.5849394142282115e-26,
+    "R_H_scale": NaN,
+    "R_M_scale": NaN,
+    "R_D_scale": 1e-12
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -0.0,
+    "rho_p_at_0": 0.0,
+    "rho_p_at_pi": 0.0,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 4.865541872709966e-10,
+    "Ha_p_at_pi": NaN,
+    "Hb_p_at_0": -4.865541872709966e-10,
+    "Hb_p_at_pi": NaN,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.0,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 1.0,
+    "Ha_at_pi": NaN,
+    "Hb_at_0": -0.9750000000000001,
+    "Hb_at_pi": NaN
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 0.0,
+    "Hbdot_T1_minus_T2_max_full": NaN,
+    "Cdot_H_max_interior": 1.2987897801686188e-07,
+    "Cdot_H_max_full": NaN,
+    "Cdot_M_max_interior": 5.5516648438114213e-08,
+    "Cdot_M_max_full": NaN,
+    "Cdot_D_max_interior": 137.8597122797657,
+    "Cdot_D_max_full": NaN,
+    "Cdot_H_scale": NaN,
+    "Cdot_M_scale": NaN,
+    "Cdot_D_scale": NaN,
+    "Hadot_range": [
+     NaN,
+     NaN
+    ],
+    "Hbdot_range": [
+     NaN,
+     NaN
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": false,
+   "propagation_ok": false,
+   "propagation_HM_ok": false,
+   "propagation_D_ok": false,
+   "status": "DAE SINGULAR: trajectory stopped at th = 0.8812 (|Hb| < 1e-3 or sign change; det = -Hb vanishes at Hb = 0; crossing requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there). Prefix checks: regularity_ok=True residuals_ok=False propagation_HM_ok=False propagation_D_ok=False -- see numbers"
+  },
+  "control_eps0_constant_b_Ha0_3.0": {
+   "name": "control_eps0_constant_b_Ha0_3.0",
+   "eps": 0.0,
+   "phi1": 0.0,
+   "r1": 0.3,
+   "w0": 0.0,
+   "Ha0": 3.0,
+   "rho0": 1.0,
+   "a": "a(th,0) = 1",
+   "b_profile": "b = 1 + eps sin^2 th",
+   "phi_profile": "phi = phi1 sin^2 th",
+   "rho_dot_profile": "rho_dot = r1 sin^2 th",
+   "phi_dot_profile": "phi_dot = w0 sin^2 th",
+   "f_D_min": -0.0,
+   "f_D_max": -0.0,
+   "rho_min": 1.0,
+   "rho_max": 1.0,
+   "radicand_min_arg": -0.0,
+   "dae_diag": {
+    "min_abs_Hb": 0.9798319115145152,
+    "Hb_singular_stop": 0.0,
+    "stop_theta": null,
+    "stop_index": 4000.0,
+    "Hb0": -1.6583333333333332,
+    "S_H0": -0.9500000000000002
+   },
+   "n_valid": 4001,
+   "completed_interval": true,
+   "Ha_range": [
+    2.3214985781811794,
+    3.000000000000001
+   ],
+   "Hb_range": [
+    -1.658333333333336,
+    -0.9798319115145152
+   ],
+   "residuals": {
+    "R_H_max_interior": 1.1303777516236124e-06,
+    "R_H_max_full": 1.1303777516236124e-06,
+    "R_M_max_interior": 2.8277380437202737e-13,
+    "R_M_max_full": 6.821210263296962e-13,
+    "R_D_max_interior": 0.0,
+    "R_D_max_full": 1.0339757656912846e-25,
+    "R_H_scale": 0.9500000000000135,
+    "R_M_scale": 0.714232902440439,
+    "R_D_scale": 1e-12
+   },
+   "regularity": {
+    "bp_at_0": 0.0,
+    "bp_at_pi": -0.0,
+    "rho_p_at_0": 0.0,
+    "rho_p_at_pi": 0.0,
+    "phi_p_at_0": 0.0,
+    "phi_p_at_pi": 0.0,
+    "Ha_p_at_0": 7.350615263826795e-12,
+    "Ha_p_at_pi": -6.785183320455502e-12,
+    "Hb_p_at_0": -6.926541306298325e-12,
+    "Hb_p_at_pi": 6.785183320455502e-12,
+    "rho_at_0": 1.0,
+    "rho_at_pi": 1.0,
+    "b_at_0": 1.0,
+    "b_at_pi": 1.0,
+    "Ha_at_0": 3.0,
+    "Ha_at_pi": 3.000000000000001,
+    "Hb_at_0": -1.6583333333333332,
+    "Hb_at_pi": -1.658333333333336
+   },
+   "propagation": {
+    "Hbdot_T1_minus_T2_max_interior": 0.0,
+    "Hbdot_T1_minus_T2_max_full": 0.0,
+    "Cdot_H_max_interior": 4.140830521137673e-06,
+    "Cdot_H_max_full": 4.140830521137673e-06,
+    "Cdot_M_max_interior": 5.5516831957980184e-08,
+    "Cdot_M_max_full": 5.5516831957980184e-08,
+    "Cdot_D_max_interior": 2.3524346973960464,
+    "Cdot_D_max_full": 2.3524346973960464,
+    "Cdot_H_scale": 83.85000000000007,
+    "Cdot_M_scale": 6.4809072905362335,
+    "Cdot_D_scale": 2.3524346973960464,
+    "Hadot_range": [
+     -13.975000000000007,
+     -7.754033472745856
+    ],
+    "Hbdot_range": [
+     4.839285638863925,
+     8.449930555555557
+    ]
+   },
+   "regularity_ok": true,
+   "residuals_ok": true,
+   "propagation_ok": false,
+   "propagation_HM_ok": true,
+   "propagation_D_ok": false,
+   "status": "VALID INITIAL DATA: regular nonconstant-b solution of (H)+(M)+(D) with small residuals -- NOT yet a cosmological solution. Propagation reported separately: (H),(M) propagate=True, (D) propagates=False"
+  }
+ },
+ "summary": {
+  "n_runs": 22,
+  "n_valid_initial_data": 7,
+  "n_propagation_HM_ok": 5,
+  "n_propagation_D_ok": 0,
+  "decision": "VALID INITIAL-DATA CONSTRUCTION(S) FOUND",
+  "propagation": "(H),(M) propagate in 5/22 runs; (D) propagates in 0/22 runs -- (D) non-propagation is a separate finding about the fixed-A ansatz, not a failure of the initial data",
+  "expansion_from_rest": "KEPT SEPARATE -- not addressed by this audit"
+ },
+ "taylor_step_verification": {
+  "method": "Independent check of the analytic Cdot formulas: advance the t=0 data by delta with a 2nd-order Taylor step using the evolution rates (Z, T1, KG), recompute R_H, R_M, R_D at t=delta from the full a-dependent formulas, compare [R(delta)-R(0)]/delta with the formula Cdot. Cdot_H/M finite differences halve with delta (tending to ~0 in real runs); Cdot_D stays constant -- genuine.",
+  "control_eps0_Ha0_3.0": {
+   "formula_Cdot": {
+    "H": 4.141e-06,
+    "M": 5.552e-08,
+    "D": 2.352
+   },
+   "finite_diff_delta_1e-4": {
+    "H": 0.002545,
+    "M": 0.001775,
+    "D": 2.351
+   },
+   "finite_diff_delta_5e-5": {
+    "H": 0.001276,
+    "M": 0.0008874,
+    "D": 2.352
+   }
+  },
+  "main_eps0.2_Ha0_5.0": {
+   "formula_Cdot": {
+    "H": 6.495e-06,
+    "M": 8.436e-06,
+    "D": 4.079
+   },
+   "finite_diff_delta_1e-4": {
+    "H": 0.03641,
+    "M": 0.0379,
+    "D": 4.073
+   },
+   "finite_diff_delta_5e-5": {
+    "H": 0.0182,
+    "M": 0.01895,
+    "D": 4.079
+   }
+  },
+  "phase_eps0.2_Ha0_5.0": {
+   "formula_Cdot": {
+    "H": 0.04245,
+    "M": 0.02664,
+    "D": 3.667
+   },
+   "finite_diff_delta_1e-4": {
+    "H": 0.03128,
+    "M": 0.04229,
+    "D": 3.609
+   },
+   "finite_diff_delta_5e-5": {
+    "H": 0.0351,
+    "M": 0.03377,
+    "D": 3.614
+   }
+  },
+  "conclusion": "Cdot_D is confirmed by two independent methods in all three checked cases; Cdot_H/M finite differences tend to ~0 in the real runs (halving with delta) and to the formula values in the phase run, confirming the small genuine (M) drift there."
+ },
+ "dae_singular_surface": {
+  "statement": "The coupled (M)+(H) system for (Ha, Hb) has coefficient-matrix determinant -Hb: singular where Hb = 0. Crossing Hb = 0 requires S_H' = 2 Ha (-2 S_m + (b'/b) Ha) there; generically false, so the surface is a genuine obstruction for the trajectory, not a solver failure. Verified analytically in the control (b = 1): (M) forces Ha+Hb = const = C, and (H) then requires Ha^2 - 2 C Ha + S_H = 0, whose discriminant 4(C^2 - S_H) goes negative when S_H exceeds C^2 (control Ha0=1: C = 0.025, max S_H = 0.84).",
+  "n_runs_stopped_at_surface": 15,
+  "stop_theta_range": [
+   0.4964,
+   3.0356
+  ]
+ },
+ "interpretation_D_nonpropagation": {
+  "statement": "(D) is the difference of the (thth) and (phph) Einstein equations, not a Bianchi-propagated constraint: the Bianchi identities govern (H) and (M) only. (D) contains no second time derivatives, so it must hold at every instant for the evolution to satisfy both (T1) and (T2); its preservation is an additional requirement on the ansatz, not guaranteed by constraint propagation. The fixed-A ansatz is therefore not dynamically closed for theta-dependent data: a consistent evolution would require a dynamical A(th,t) (third scale factor, with (T2) as its evolution equation) or initial data with Cdot_D = 0 (not found in the 22-run scan; Cdot_D grows with Ha0 and never approaches zero). For homogeneous data (D) is trivially 0 = 0, consistent with R3 closing."
+ }
+}

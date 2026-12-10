@@ -1,0 +1,345 @@
+{
+ "program": "SFM-1A",
+ "scope": "strictly analytical action/stress-energy/constraint audit; no numerical evolution, no added interactions",
+ "metric": "ds^2=-dt^2+a(th,t)^2[A(th)^2 dph^2+dth^2]+b(th,t)^2 dz^2, A=sin(th)(1-sin^2(th)/5), 8 pi G=1, z open",
+ "scalar_action": "L=-g^mu nu d_mu Psi* d_nu Psi - m^2|Psi|^2 -(lam/2)|Psi|^4, minimal coupling, signature (-,+,+,+), natural units",
+ "parameters_checks": {
+  "m": 1.0,
+  "lam": 0.5
+ },
+ "task2_variational_derivation": {
+  "formula_derived": "T_mu nu = d_mu Psi* d_nu Psi + d_nu Psi* d_mu Psi + g_mu nu L  (variational, T_mu nu = -(2/sqrt(-g)) dS/dg^mu nu)",
+  "hamiltonian_cross_check": {
+   "H_minus_minus_Tt_t_simplifies_to": "0",
+   "result": "0: the derived T gives -T^t_t = H exactly, so the energy density is the canonical Hamiltonian density (positive for m^2>=0, lam>0)"
+  },
+  "btr1_formula_check": {
+   "btr1_stated": "T_mu nu = d_mu Psi* d_nu Psi + d_nu Psi* d_mu Psi - g_mu nu L",
+   "H_minus_minus_Tt_t_btr1_simplifies_to": "(g0*g1*(lam*(X(t, th)**2 + Y(t, th)**2) + 2*m**2)*(X(t, th)**2 + Y(t, th)**2) + 2*g0*(Derivative(X(t, th), th)**2 + Derivative(Y(t, th), th)**2) + 2*g1*(Derivative(X(t, th), t)**2 + Derivative(Y(t, th), t)**2))/(g0*g1)",
+   "result": "NOT 0: BTR-1's stated formula has the WRONG SIGN on the metric term. It gives -T^t_t = 3|Psi_t|^2 - |grad Psi|^2 - V instead of |Psi_t|^2 + |grad Psi|^2 + V. For BTR-1's plane wave (m=1, lam=0.5, rho0=1, k=2, omega^2=5.5, L=0.25) the correct T_tt = 10.75 = H, while BTR-1 reported T00 = 11.25. CORRECTION: the metric term is +g_mu nu L. BTR-1's EOM/current/phase-identity results are unaffected (they do not use T); only the stated stress tensor and the plane-wave T00 number change. BTR-1 files untouched; the correction is recorded here."
+  },
+  "note": "The momentum-flux and anisotropy identities below are unaffected by this sign (no metric term in T_tth; the metric term cancels in T^th_th - T^ph_ph), but the Hamiltonian constraint and evolution equations use the CORRECTED T."
+ },
+ "task2_T_components": {
+  "rho_Psi": "|Psi_t|^2 + |Psi_th|^2/a^2 + m^2|Psi|^2 + (lam/2)|Psi|^4",
+  "T^t_t": "-rho_Psi",
+  "T^th_th": "2|Psi_th|^2/a^2 + L",
+  "T^ph_ph": "L",
+  "T^z_z": "L",
+  "T^t_th": "-2 Re(Psi_t* Psi_th) = -2(Xt Xth + Yt Yth)",
+  "T^t_z": "0 (Psi z-independent, metric z-independent)",
+  "T^th_z": "0",
+  "L": "|Psi_t|^2 - |Psi_th|^2/a^2 - V",
+  "anisotropy_source_Tthth_minus_Tphph": "2*(Derivative(X(t, th), th)**2 + Derivative(Y(t, th), th)**2)/a(t, th)**2",
+  "momentum_flux_identity": {
+   "identity": "T^t_th = -2 (rho_t rho_th + rho^2 phi_t phi_th) for Psi = rho exp(i phi)",
+   "sympy_residual_manual_product_check": "0",
+   "homogeneous_limit_rhoth_eq_phith_eq_0": "0",
+   "result": "0 in both checks: the identity holds exactly. T^t_th = 0 for a homogeneous scalar (rhoth = phith = 0) and is generically nonzero when the scalar has BOTH temporal and angular gradients. The scalar therefore CAN supply the momentum flux the original SR&CT matter prescription lacked (its T^t_th = 0 identically). Whether the complete field equations permit the profile is Task 5, not settled by this identity."
+  }
+ },
+ "task3_verification_homogeneous_vs_R3": {
+  "max_abs_err_30pts": {
+   "Gtt": 1.7763568394002505e-14,
+   "Gtth": 0.0,
+   "Gthth": 1.509903313490213e-14,
+   "Gphph": 1.3322676295501878e-14,
+   "Gzz": 1.2434497875801753e-14,
+   "Gtz": 0.0,
+   "Gthz": 0.0
+  },
+  "note": "general a(th,t), b(th,t) Einstein tensor, restricted to a=a(t), b=b(t), vs R3's verified closed forms"
+ },
+ "task3_verification_static_R3IV_subcase": {
+  "profile": "a=1, b=1+eps cos th, all time derivatives 0",
+  "max_abs_err_over_eps_and_theta": {
+   "Gtt_plus_K_minus_DLap_over_b": 3.164135620181696e-15,
+   "Gzz_plus_K": 1.3322676295501878e-15,
+   "Gthth_minus_ApA_bth_over_b": 1.5543122344752192e-15,
+   "Gphph_minus_bthth_over_b": 3.552713678800501e-15,
+   "Gtth": 0.0,
+   "Gtz": 0.0,
+   "Gthz": 0.0
+  }
+ },
+ "task3_off_diagonal_zeros": {
+  "max_abs_Gtz_Gthz_30pts": {
+   "Gtz": 0.0,
+   "Gthz": 0.0
+  },
+  "note": "G^t_z = G^th_z = 0 identically (metric independent of ph, z; scalar respects the same symmetry)"
+ },
+ "task3_closed_forms": {
+  "G^t_th": "d_th(Ha) + (d_t d_th b - Ha d_th b)/b",
+  "G^t_th_max_err_30pts": 2.220446049250313e-16,
+  "G^t_t": "-[K - DLap_A(ln a)]/a^2 + DLap_A(b)/(a^2 b) - Ha^2 - 2 Ha Hb",
+  "G^t_t_max_err_30pts": 5.773159728050814e-15,
+  "G^z_z": "-2 Had - 3 Ha^2 - [K - DLap_A(ln a)]/a^2 (NO b-terms)",
+  "G^z_z_max_err_30pts": 6.827871601444713e-15,
+  "note": "0 means the closed form is exact. G^z_z has no b-terms at all, as in R3-IV; the section curvature enters through K_2 = [K - DLap_A(ln a)]/a^2, the Gaussian curvature of the deformed section."
+ },
+ "task3_X_fit": {
+  "definition": "G^th_th = -(att/a + btt/b + Ha Hb) + X_th ; G^ph_ph = -(att/a + btt/b + Ha Hb) + X_ph",
+  "basis": [
+   "athth/a^3",
+   "(ath/a)^2/a^2",
+   "(Ap/A)(ath/a)/a^2",
+   "(ath/a)(bth/b)/a^2",
+   "App/(A a^2)=-K/a^2",
+   "bthth/(a^2 b)",
+   "(Ap/A) bth/(a^2 b)"
+  ],
+  "coeffs_X_th": [
+   -1.8180314527006442e-15,
+   4.440892098500626e-16,
+   -3.3306690738754696e-16,
+   1.000000000000004,
+   -1.5959455978986625e-15,
+   -3.3306690738754696e-15,
+   0.9999999999999905
+  ],
+  "coeffs_X_ph": [
+   9.533856148936453e-16,
+   6.661338147750939e-16,
+   7.771561172376096e-16,
+   -1.0000000000000027,
+   1.7208456881689926e-15,
+   1.0000000000000009,
+   7.202571872255703e-15
+  ],
+  "max_abs_fit_residual_X_th_200pts": 9.015010959956271e-14,
+  "max_abs_fit_residual_X_ph_200pts": 9.37860900052101e-14,
+  "note": "Coefficients near integers/0 identify the closed form; the residual tests whether the basis spans X. D = X_th - X_ph is the anisotropy source (Task 4)."
+ },
+ "task2_conservation": {
+  "identity_tested": "div T_nu = +(EOM* d_nu Psi + EOM d_nu Psi*), EOM = box Psi - m^2 Psi - lam|Psi|^2 Psi, test functions a,b,X,Y stated in script",
+  "max_abs_divT_minus_RHS_20pts_t_th_ph_z": [
+   1.3322676295501878e-14,
+   2.6645352591003757e-15,
+   0.0,
+   0.0
+  ],
+  "max_abs_divT_plus_RHS_20pts_t_th_ph_z": [
+   17.721616503724896,
+   11.270370596615273,
+   0.0,
+   0.0
+  ],
+  "max_abs_RHS_scale_20pts": [
+   8.860808251862448,
+   5.635185298307636,
+   0.0,
+   0.0
+  ],
+  "result": "PLUS-sign identity holds (err ~1e-14 vs scale O(1)); minus-sign fails. Conservation follows from the scalar EOM + Bianchi identity, as required for constraint propagation (Task 4)."
+ },
+ "task3_field_equations": {
+  "definitions": {
+   "Ha": "at/a (th-dependent in general)",
+   "Hb": "bt/b (th-dependent in general)",
+   "Had": "att/a - Ha^2",
+   "Hbd": "btt/b - Hb^2",
+   "DLap_A(f)": "f'' + (A'/A) f'",
+   "K": "-A''/A = (11-9 sin^2 th)/(5-sin^2 th)",
+   "K2": "[K - DLap_A(ln a)]/a^2 (section Gaussian curvature)",
+   "rho_Psi": "|Psi_t|^2 + |Psi_th|^2/a^2 + V",
+   "Lsc": "|Psi_t|^2 - |Psi_th|^2/a^2 - V",
+   "V": "m^2|Psi|^2 + (lam/2)|Psi|^4"
+  },
+  "hamiltonian_H": "[K-DLap_A(ln a)]/a^2 - DLap_A(b)/(a^2 b) + Ha^2 + 2 Ha Hb = rho_Psi",
+  "momentum_M": "d_th(Ha) + (d_t d_th b - Ha d_th b)/b = -2(Xt Xth + Yt Yth)",
+  "thth_T1": "-(Had+Hbd+Ha^2+Hb^2+Ha Hb) + (ath/a)(bth/b)/a^2 + (Ap/A) bth/(a^2 b) = 2|Psi_th|^2/a^2 + Lsc",
+  "phph_T2": "-(Had+Hbd+Ha^2+Hb^2+Ha Hb) - (ath/a)(bth/b)/a^2 + bthth/(a^2 b) = Lsc",
+  "zz_Z": "-2 Had - 3 Ha^2 - [K - DLap_A(ln a)]/a^2 = Lsc",
+  "anisotropy_D": "-[bthth - (Ap/A) bth - 2(ath/a) bth]/(a^2 b) = 2|Psi_th|^2/a^2",
+  "tz_thz": "0 = 0 identically",
+  "constraints": "(H) Hamiltonian, (M) momentum, (D) anisotropy",
+  "evolution": "(Z) + (T1) [or (T2) given (D)]"
+ },
+ "task3_klein_gordon": {
+  "box_Psi": "-Psi_tt - (2 Ha + Hb) Psi_t + (1/a^2)[Psi_thth + ((Ap/A) + (bth/b)) Psi_th]",
+  "EOM": "box Psi - m^2 Psi - lam|Psi|^2 Psi = 0",
+  "max_abs_err_vs_Gamma_based_box_20pts": 7.327471962526033e-15,
+  "note": "sqrt(-g) g^thth = A b depends on b, so the th-part carries (bth/b) as well as (Ap/A). In the homogeneous limit this is the standard KG equation Psi_tt + (2 Ha + Hb) Psi_t + m^2 Psi + lam|Psi|^2 Psi = 0."
+ },
+ "task4_bianchi_check": {
+  "max_abs_div_G_nu_10pts_t_th_ph_z": [
+   9.443508891537888e-10,
+   1.194780810398477e-08,
+   0.0,
+   0.0
+  ],
+  "max_abs_G_scale_10pts": [
+   0.8279532440220265,
+   0.13786185048117983,
+   0.08642415763239217,
+   1.1114996231788117
+  ],
+  "result": "div G = 0 to finite-difference accuracy (err ~1e-6 vs scale O(1); the residual is the central-difference truncation, h=1e-4). Together with scalar conservation (Part 2c), the ADM argument gives constraint propagation: if (H), (M), (D) hold at one instant and the evolution equations (Z), (T1) hold, the constraints hold for all time."
+ },
+ "task5a_transverse_sector": {
+  "r3iv_freeze_chain_broken": {
+   "momentum_link": "(M) is sourced by T^t_th = -2(rhot rhoth + rho^2 phit phith), generically nonzero (Part 1b identity); it no longer forces btth = Ha bth",
+   "D_link": "(D) is sourced by 2|Psi_th|^2/a^2; it no longer forces b' = C(t) A(th) a^2",
+   "hamiltonian_link": "(H) relates DLap_A(b)/b to rho_Psi (dynamical), not to a fixed profile; it no longer forces DLap_A(b)/b = a^2(Ha^2+2 Ha Hb)"
+  },
+  "D_link_exhibit": {
+   "profile": "a = 1, b = 1 + 0.2 sin^2 th",
+   "required_|Psi_th|^2_min_on_grid": 4.799999894201258e-05,
+   "required_|Psi_th|^2_max_on_grid": 0.16666330969981027,
+   "bprime_vs_frozen_form_C_times_A_max_residual": 0.19999480600518058,
+   "best_C": -2.2894592794494792e-17,
+   "result": "required |Psi_th|^2 >= 0 everywhere on the grid, and b' is NOT of the frozen form C*A (residual O(0.1), not 0). So (D) admits nonconstant-b data with nonzero scalar gradient: the D link of the freeze is broken by an explicit profile."
+  },
+  "momentum_link_note": "T^t_th can take any prescribed value pointwise: with phit = 0, T^t_th = -2 rhot rhoth, so choosing rhot achieves any value where rhoth != 0. The momentum constraint is therefore sourced, not vacuous.",
+  "verdict_transverse": "CHANGED, NOT CLEARED: the R3-IV freeze chain is broken at all three links by scalar sources, so b' = 0 is NOT forced by the constraints. But no consistent nonconstant-b solution is demonstrated here (see safeguard S1)."
+ },
+ "task5b_expansion_from_rest": {
+  "homogeneous_scalar_inconsistency": {
+   "statement": "(Z) with homogeneous a requires K/a^2 + Lsc th-independent; Lsc is th-independent for homogeneous Psi but K varies over the section",
+   "K_min": 0.5000321010208212,
+   "K_max": 2.1994560290175884,
+   "K_variation_max_minus_min": 1.6994239279967673,
+   "result": "variation 1.7 != 0: NO homogeneous-scalar solution exists, static or expanding. The scalar MUST carry angular dependence (or a must) to satisfy (Z)."
+  },
+  "integral_identity_check": {
+   "int_DLap_A_b_times_A_dth": -8.224775186430056e-06,
+   "int_b_times_A_dth": 1.957323052484846,
+   "result": "int DLap_A(b) A dth = 0 (to quadrature accuracy) while int b A dth > 0: hence DLap_A(b)/b cannot be a nonzero constant in th."
+  },
+  "at_rest_proof": {
+   "steps": [
+    "At rest (Ha=Hb=0, Psi_t=0) with homogeneous a, (Z) gives 2 Had = rho_Psi - K/a^2; Had is th-independent, so rho_Psi - K/a^2 is constant in th.",
+    "(H) at rest gives DLap_A(b)/b = K - a^2 rho_Psi = -2 a^2 Had, constant in th.",
+    "Integral identity forces that constant to 0: Had = 0 and DLap_A(b) = 0 (hence b constant by (A b')'=0).",
+    "Then (D) at rest gives |Psi_th|^2 = 0, so Psi is homogeneous and rho_Psi = V(|Psi|) is th-independent.",
+    "But (Z)+(H) require rho_Psi = K(th)/a^2, which varies with th. CONTRADICTION."
+   ],
+   "Had_at_rest": 0,
+   "Hddot_at_rest": "0 as well: d/dt of (Z) at rest gives 2 Hddot_a = -K2dot - Lsc_dot; K2dot = 0 since (ln a)_t = Ha = 0, and Lsc_dot = 0 since Psi_t = 0 identically at rest, so the section has zero initial acceleration AND zero initial jerk from rest.",
+   "no_rest_data_scan": {
+    "min_over_rho0_max_th_|V-K|": 0.8571788265175884,
+    "best_rho0": 1.03,
+    "best_V": 1.3422772025,
+    "result": "min max-deviation 0.85 > 0: no homogeneous rest data exists in the homogeneous-a sector. Rest data is not merely obstructed from expanding; it does not exist."
+   }
+  },
+  "verdict_expansion_from_rest": "NO EXPANSION FROM REST DEMONSTRATED. The homogeneous-scalar route is inconsistent (not just obstructed); at rest with homogeneous a, Had = Hddot_a = 0 is proved, and rest data itself does not exist in that sector. Rest data with th-dependent a is a separate PDE question, open, not settled here.",
+  "task5c_escape_costs": {
+   "nonzero_initial_expansion": "requires Ha(0) != 0 as initial data (as in R3 Branch 2) AND the tracking condition K/a^2 + Lsc = const in th (from (Z) with homogeneous a): a tuned scalar profile, not a generic one",
+   "tuned_scalar_profile": "(Z) forces Lsc to track -K/a^2 up to a th-independent constant (with homogeneous a); the profile is data, not derived",
+   "additional_postulate": "none introduced in this audit; no new postulate is needed to state the equations, and none is claimed to unlock either frozen sector"
+  }
+ },
+ "task6_limit_psi_to_zero": {
+  "max_abs_T_components_at_test_points": {
+   "1.0": {
+    "Ttt": 4.4654801083844795,
+    "Ttth": 1.3901954161383987,
+    "Dsrc": 0.42849945032365416,
+    "Tzz": 4.090395903904984
+   },
+   "0.1": {
+    "Ttt": 0.044613609414657786,
+    "Ttth": 0.013901954161383985,
+    "Dsrc": 0.004284994503236542,
+    "Tzz": 0.04094515070823685
+   },
+   "0.01": {
+    "Ttt": 0.0004461319749796592,
+    "Ttth": 0.00013901954161383987,
+    "Dsrc": 4.2849945032365414e-05,
+    "Tzz": 0.0004094556262492872
+   }
+  },
+  "result": "every T component scales as eps^2 and vanishes as Psi -> 0. The equations then become G = 0 (vacuum). Psi -> 0 does NOT recover SR&CT: the string matter is a different source. SR&CT is recovered only by the equation-level route below (geometry identical + matter substitution)."
+ },
+ "task6_limit_srct_recovery": {
+  "geometric_side_restricted_a_of_t_b_of_th_t_vs_R3IV": {
+   "max_abs_err_30pts": {
+    "Gtt": 5.1514348342607263e-14,
+    "Gtth": 4.440892098500626e-16,
+    "Gthth": 1.4210854715202004e-14,
+    "Gphph": 2.4646951146678475e-14,
+    "Gzz": 4.218847493575595e-14
+   },
+   "note": "derived G closed forms, restricted to a=a(t), b=b(th,t), vs R3-IV's verified closed forms"
+  },
+  "matter_substitution_string_T": {
+   "string_T": "T^t_t = T^z_z = -K/a^2, T^th_th = T^ph_ph = 0, T^t_th = 0",
+   "reduction_residuals_30pts": {
+    "H": 9.059419880941277e-14,
+    "M": 2.220446049250313e-16,
+    "D": 5.417888360170764e-14,
+    "Z": 9.592326932761353e-14
+   },
+   "reductions": {
+    "H": "DLap_A(b)/b = a^2(Ha^2 + 2 Ha Hb)",
+    "M": "d_t d_th b = Ha d_th b",
+    "D": "b'' = (Ap/A) b'",
+    "Z": "2 Had + 3 Ha^2 = 0"
+   },
+   "result": "with the string matter substituted, the SFM-1A equations reduce EXACTLY (term by term) to the SR&CT R3/R3-IV system. This is the actual equation-level limit: the geometry is identical and the matter is swapped. Psi -> 0 alone gives vacuum, not SR&CT."
+  }
+ },
+ "task6_limit_isotropic_flat": {
+  "kantowski_sachs_a_eq_b_A_eq_sin_Psi_of_t": {
+   "T1_minus_Z_geometric_difference": "K2 = 1/a^2",
+   "T1_minus_Z_matter_difference": "T^th_th - T^z_z = 0 (homogeneous Psi)",
+   "mismatch_at_a_eq_2": 0.25,
+   "result": "the a=b homogeneous-scalar ansatz is inconsistent by 1/a^2: there is NO S^3-FRW limit of this geometry (S^2 x R, not S^3). The scalar EOM and conservation take standard form in this limit (KG verified Part 3), but the Einstein system still requires angular-gradient tracking 2|Psi_th|^2/a^2 = K2."
+  },
+  "flat_large_a_limit": {
+   "K2_at_a_1_10_100_th_pi_over_6": [
+    1.8421052631578947,
+    0.018421052631578946,
+    0.00018421052631578948
+   ],
+   "result": "K2 ~ 1/a^2 -> 0 as a -> inf: the section flattens and the equations reduce to the Minkowski scalar system (box -> box_Mink, T -> Minkowski T). The curvature terms are the only obstruction to flatness."
+  }
+ },
+ "task1_action": {
+  "total_action": "S = int d^4x sqrt(-g) [ R/2 + L_Psi ], 8 pi G = 1 (Einstein-Hilbert R/(16 pi G) = R/2)",
+  "scalar_action": "L_Psi = -g^mu nu d_mu Psi* d_nu Psi - m^2|Psi|^2 - (lam/2)|Psi|^4",
+  "coupling": "MINIMAL: no xi R |Psi|^2 curvature coupling. No compelling reason to depart from minimal coupling at this stage; the audit starts minimal as instructed.",
+  "signature_units": "(-,+,+,+), natural units hbar = c = 1",
+  "couplings": "m^2 >= 0, lam > 0 (stated ranges; checks use m = 1, lam = 0.5)",
+  "boundary_terms": "Gibbons-Hawking-York term for gravity; no boundary term needed for the scalar with Dirichlet data (delta Psi = 0 on the boundary)",
+  "kinetic_health": "-T^t_t = H = |Psi_t|^2 + |grad Psi|^2 + V >= 0 for m^2 >= 0, lam > 0 (verified symbolically Part 1a): healthy, non-ghost",
+  "verdict_action_consistency": "CONSISTENT: the action is well-defined, minimally coupled, and kinetically healthy; no hidden coupling. The BTR-1 stress-tensor sign correction (Part 1a) concerns the stated T formula, not the action."
+ },
+ "verdicts": {
+  "1_action_consistency": "CONSISTENT (minimal coupling, healthy kinetic sign, BTR-1 T-sign correction recorded)",
+  "2_constraint_closure": "CLOSES (constraints (H),(M),(D) identified and independent; propagation via Bianchi identity, verified numerically, plus scalar conservation, verified symbolically/numerically)",
+  "3_transverse_sector": "CHANGED, NOT CLEARED (R3-IV freeze chain broken at all three links by scalar sources; b' = 0 not forced by the constraints; no consistent nonconstant-b solution demonstrated)",
+  "4_expansion_from_rest": "NO EXPANSION FROM REST DEMONSTRATED (homogeneous-scalar ansatz inconsistent; at rest with homogeneous a, Had = Hddot_a = 0 proved and rest data does not exist; th-dependent-a rest data open)"
+ },
+ "safeguards": {
+  "S1_nonzero_Ttth_not_proof_of_profile": {
+   "statement": "A nonzero T^t_th is NOT proof that a dynamically consistent angular profile exists.",
+   "still_needed": [
+    "a solution of the coupled constraint PDE system (H)+(M)+(D) for (a, b, Psi) profiles at an instant",
+    "constraint propagation in the th-dependent setting (ingredients verified: Bianchi + conservation)",
+    "the scalar EOM solved consistently with the evolving geometry (KG form verified, solution not constructed)",
+    "pole regularity: Psi', b', a' must vanish appropriately at th = 0, pi where A = 0",
+    "the tracking condition K/a^2 + Lsc = const in th (from (Z) with homogeneous a) and the global balance from (H) must both be met"
+   ]
+  },
+  "S2_changed_expansion_equation_not_proof": {
+   "statement": "A changed expansion equation is NOT proof that expansion can begin from rest.",
+   "initial_value_check_done": "at rest with homogeneous a, Had = 0 AND Hddot_a = 0 are proved (integral obstruction + time-derivative argument), and rest data does not exist in that sector (no-rest-data scan: min max-deviation 0.85 > 0). The initial-value problem was checked explicitly, not assumed."
+  },
+  "S3_srct_recovery_is_equation_level": {
+   "statement": "Recovering SR&CT when scalar stress-energy vanishes is an ACTUAL EQUATION-LEVEL LIMIT, not a verbal correspondence.",
+   "shown": [
+    "Psi -> 0 term by term: every T component -> 0 as eps^2 (numeric scaling check); the equations become G = 0 (vacuum), NOT SR&CT",
+    "geometric side identical: derived G closed forms restricted to a=a(t), b=b(th,t) match R3-IV (err <= 1.8e-14)",
+    "matter substitution: string T into the SFM-1A equations reproduces the R3/R3-IV system term by term (residuals ~1e-15)"
+   ]
+  }
+ },
+ "central_question": {
+  "question": "Does the scalar change the constraint structure, or does it merely provide another source that the old constraints still restrict?",
+  "answer": "The scalar GENUINELY CHANGES the constraint structure: all three links of the R3-IV freeze chain are sourced (momentum by T^t_th, anisotropy by 2|Psi_th|^2/a^2, Hamiltonian by rho_Psi), so the old constraints do not restrict the new source the way they restricted the string matter. BUT the changed structure does not by itself deliver expansion from rest or a demonstrated nonconstant-b solution: the new constraints impose their own conditions (tracking, global balance, rest-data impossibility in the homogeneous-a sector). The scalar opens the question; it does not answer it."
+ }
+}

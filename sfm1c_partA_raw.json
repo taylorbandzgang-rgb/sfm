@@ -1,0 +1,9 @@
+{
+ "Gtt": "-2*at_s*bt_s/(a_s*b_s) - at_s**2/a_s**2 + bthth_s/(a_s**2*b_s) + athth_s/a_s**3 - ath_s**2/a_s**4 - At_s*bt_s/(A_s*b_s) - At_s*at_s/(A_s*a_s) + Ath_s*bth_s/(A_s*a_s**2*b_s) + Ath_s*ath_s/(A_s*a_s**3) + Athth_s/(A_s*a_s**2)",
+ "Gtth": "btth_s/b_s - at_s*bth_s/(a_s*b_s) + atth_s/a_s - at_s*ath_s/a_s**2 + At_s*ath_s/(A_s*a_s) + Atth_s/A_s",
+ "Gthth": "-btt_s/b_s - at_s*bt_s/(a_s*b_s) - att_s/a_s + ath_s*bth_s/(a_s**3*b_s) - At_s*bt_s/(A_s*b_s) - 2*At_s*at_s/(A_s*a_s) + Ath_s*bth_s/(A_s*a_s**2*b_s) - Att_s/A_s",
+ "Gphph": "-btt_s/b_s - at_s*bt_s/(a_s*b_s) - att_s/a_s + bthth_s/(a_s**2*b_s) - ath_s*bth_s/(a_s**3*b_s)",
+ "Gzz": "-2*att_s/a_s - at_s**2/a_s**2 + athth_s/a_s**3 - ath_s**2/a_s**4 - 3*At_s*at_s/(A_s*a_s) + Ath_s*ath_s/(A_s*a_s**3) + Athth_s/(A_s*a_s**2) - Att_s/A_s",
+ "Gtz": "0",
+ "Gthz": "0"
+}
